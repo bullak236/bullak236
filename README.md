@@ -5,7 +5,7 @@
 > Building fast, reliable web applications and internal business tools — from database schema to edge deployment.  
 > *Desarrollo aplicaciones web y herramientas de gestión rápidas y confiables, desde el diseño de base de datos hasta el deploy en producción.*
 
-📍 Argentina (Remote / Remoto — US & LATAM timezones) · [LinkedIn]([https://www.linkedin.com/in/mirko-bulacio](https://www.linkedin.com/in/mirko-bulacio-5a6797305/)) · [GitHub](https://github.com/bullak236)
+📍 Argentina (Remote / Remoto — US & LATAM timezones) · [LinkedIn](https://www.linkedin.com/in/mirko-bulacio](https://www.linkedin.com/in/mirko-bulacio-5a6797305/)) · [GitHub](https://github.com/bullak236)
 
 ---
 
